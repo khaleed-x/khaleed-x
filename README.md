@@ -1,55 +1,81 @@
-## Khalid Ayomide Oyekunle
-### Backend Software Engineer
-I design and build reliable, maintainable, and scalable backend systems using ASP.NET Core through thoughtful architecture, scalable design, and continuous learning.
+# Khalid Ayomide Oyekunle
+### Software Engineer
 
-My interests extend beyond implementing features. I enjoy understanding the architectural decisions that make software reliable, scalable, and maintainable as it evolves.
+I build reliable, maintainable, and scalable software systems, with a strong focus on backend engineering, system architecture, and thoughtful software design.
 
-I'm currently exploring distributed systems, asynchronous processing, and modern backend architecture through real-world projects.
+My work involves more than implementing features. I value understanding system requirements, establishing clear architectural boundaries, and making deliberate engineering decisions that keep software dependable as it evolves.
+
+My primary engineering stack centres on C# and .NET, while I also work with TypeScript, JavaScript, React, and other technologies where they fit the problem.
 
 ## Current Focus
 
-- Collaboratively Building **Velora**, an open-source distributed background job processing platform.
-- Developing production-ready backend applications with ASP.NET Core.
-- Deepening my understanding of software architecture and distributed systems.
-- Learning cloud-native backend engineering and scalable system design.
+- Leading engineering infrastructure at **Hosté**, covering architecture, backend systems, databases, integrations, and deployment operations.
+- Building **Velora**, a distributed background job processing platform exploring asynchronous execution across different programming languages.
+- Developing maintainable backend applications and APIs with C# and ASP.NET Core.
+- Deepening my understanding of distributed systems, system design, and scalable software architecture.
 
 ## Featured Projects
 
+### Hosté
+A platform supported by a modular monolith backend built with Node.js, Express, TypeScript, PostgreSQL, and Prisma. My work includes architecture, backend systems, database design, integrations, and deployment operations.
+
 ### Velora
-Open-source distributed background job processing platform exploring reliable asynchronous task execution across language-agnostic workers.
+A distributed background job processing platform exploring queue-based communication, worker orchestration, and asynchronous task execution across different programming languages.
 
-###  VaultNG
-ASP.NET Core backend for a unified fintech platform supporting wallets, transfers, savings, investments, and business payments.
+### VaultNG
+A fintech platform bringing together digital wallets, transfers, goal-based savings, fixed-return investments, and business payment collection.
 
-###  AurHER
-Production-ready ASP.NET Core e-commerce platform featuring secure payments, background processing, and an administration dashboard.
+### AurHER
+A production e-commerce platform built with ASP.NET Core, featuring payment integration, asynchronous notifications, media handling, and administration tools.
 
-###  Synclirix Backend
-Backend services powering a collaborative workspace platform with role-based authorization and activity tracking.
+### Synclirix
+A collaborative workspace platform with project and task workflows, role-based access control, and activity tracking.
 
 ## Tech Stack
 
-**Backend**
-- ASP.NET Core
-- C#
-- Entity Framework Core
-- REST APIs
+**Languages**
+- C# (Primary)
+- TypeScript
+- JavaScript
+- PHP
+- Python
 
-**Databases**
+**Backend Engineering**
+- ASP.NET Core
+- Node.js
+- Express
+- REST API Development
+- Entity Framework Core
+- Background Services
+- Docker
+
+**Databases & Data Access**
 - PostgreSQL
 - SQL Server
+- MySQL
+- Prisma
 
-**Frontend Technologies**
+**Frontend**
 - React
-- HTML • CSS • JavaScript
+- HTML
+- CSS
+
+**Architecture & Engineering**
+- Modular Monoliths
+- Layered Architecture
+- Dependency Injection
+- Repository and Service Patterns
+- System Design
 
 **Currently Exploring**
+- .NET Native AOT
 - Distributed Systems
+- Queue-Based Architecture
 - Cloud Infrastructure
-- Scalable Backend Architecture
 
 ## Connect
 
-- Portfolio: https://khaleed-portfolio.vercel.app
-- LinkedIn: https://linkedin.com/in/khalid-oyekunle-54944230b
-- Email: oyekunlekhalid0122@gmail.com
+- **Portfolio:** https://khalid-oyekunle.vercel.app
+- **LinkedIn:** https://www.linkedin.com/in/khalid-oyekunle-54944230b
+- **GitHub:** https://github.com/khaleed-x
+- **Email:** Oyekunlekhalid0122@gmail.com
